@@ -1,5 +1,5 @@
 # 💫 About Me:
-i'm junour devoloper
+I'm a junior developer working with C++, JavaScript, and HTML5. I spend most of my time building small projects, figuring out how things work under the hood, and getting better at writing clean, reliable code. Right now, I'm focused on strengthening my fundamentals in both systems programming and front-end web development while looking for real-world problems to solve.
 
 
 # 💻 Tech Stack:
